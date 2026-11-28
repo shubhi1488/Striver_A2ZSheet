@@ -1,3 +1,4 @@
+#Left shift operator-
 import java.util.*;
 public class Main {
     public static int minimumnoofflipbits(int start,int goal){
@@ -15,5 +16,19 @@ public class Main {
         int start=sc.nextInt();
         int end=sc.nextInt();
         System.out.println("Number of bits flipped are:"+minimumnoofflipbits(start,end));
+    }
+}
+
+#Right shift operator
+class Solution {
+    public int minBitFlips(int start, int goal) {
+        int num=start^goal;
+        int cnt=0;
+        while(num!=0){
+            cnt+=num&1;
+            num=num>>1;
+        }
+        return cnt;
+        
     }
 }
